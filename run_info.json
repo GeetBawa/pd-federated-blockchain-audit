@@ -1,0 +1,12 @@
+{
+  "win": 256,
+  "step": 128,
+  "fs": 64.0,
+  "rounds": 60,
+  "local_steps": 10,
+  "lr": 0.05,
+  "lam": 0.001,
+  "windows": 8877,
+  "freeze_windows": 860,
+  "seconds": 88.1
+}

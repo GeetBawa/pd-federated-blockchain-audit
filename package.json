@@ -1,0 +1,15 @@
+{
+  "name": "pd-federated-blockchain-audit",
+  "version": "1.0.0",
+  "description": "Blockchain audit experiments (local Ganache chain) for the federated Parkinson's disease study",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "compile": "node code/compile.js"
+  },
+  "dependencies": {
+    "ethers": "6.17.0",
+    "ganache": "^7.9.2",
+    "solc": "^0.8.20"
+  }
+}

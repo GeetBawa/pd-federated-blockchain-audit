@@ -1,0 +1,400 @@
+{
+  "meta": {
+    "node": "v22.23.5",
+    "ethers": "6.17.0",
+    "contract_bytes": 1792
+  },
+  "performance": {
+    "lr": {
+      "n_params": 353,
+      "bytes_per_update": 2824,
+      "hash_crosscheck": "300/300",
+      "train_ms_per_round_median": 1.5473619999966104,
+      "sequential": {
+        "total_s": 7.571921376999999,
+        "n_tx": 300,
+        "throughput_tx_per_s": 39.62006273747922,
+        "round_latency_ms": {
+          "n": 60,
+          "median": 122.5890929999996,
+          "q1": 115.58092000000033,
+          "q3": 132.92484400000012,
+          "min": 103.02234300000055,
+          "max": 176.57702699999993,
+          "mean": 126.1092133333334
+        },
+        "agg_latency_ms": {
+          "n": 60,
+          "median": 26.86087100000009,
+          "q1": 24.92232100000001,
+          "q3": 30.299150000000736,
+          "min": 20.96696400000019,
+          "max": 41.03229400000009,
+          "mean": 27.906545700000084
+        },
+        "update_gas": {
+          "n": 240,
+          "median": 51296,
+          "q1": 51296,
+          "q3": 51296,
+          "min": 51272,
+          "max": 51296,
+          "mean": 51294.35
+        },
+        "agg_gas": {
+          "n": 60,
+          "median": 35160,
+          "q1": 35160,
+          "q3": 35160,
+          "min": 35136,
+          "max": 69360,
+          "mean": 35726.6
+        },
+        "total_gas": 14454240,
+        "hash_ms_per_file": {
+          "n": 60,
+          "median": 0.012468600000011066,
+          "q1": 0.011480000000119617,
+          "q3": 0.014138599999932921,
+          "min": 0.010411999999996624,
+          "max": 0.024592399999892222,
+          "mean": 0.013497133333329431
+        },
+        "update_latency_ms": {
+          "n": 240,
+          "median": 23.265542000000096,
+          "q1": 21.102088999999978,
+          "q3": 26.91629499999999,
+          "min": 16.12052400000084,
+          "max": 53.90446199999951,
+          "mean": 24.548152516666672
+        }
+      },
+      "audit_honest": {
+        "flags": 0,
+        "audit_ms": 14.727021000000605,
+        "events": 300,
+        "last_round": 60
+      },
+      "deploy_gas": 428055,
+      "register_gas": 45149,
+      "concurrent": {
+        "total_s": 5.309207404,
+        "n_tx": 300,
+        "throughput_tx_per_s": 56.50560943879825,
+        "round_latency_ms": {
+          "n": 60,
+          "median": 84.57553799999914,
+          "q1": 80.12994000000072,
+          "q3": 92.7215099999994,
+          "min": 69.8667430000005,
+          "max": 136.4585449999995,
+          "mean": 88.40029151666661
+        },
+        "agg_latency_ms": {
+          "n": 60,
+          "median": 25.493781999999555,
+          "q1": 23.808978000000934,
+          "q3": 29.06796200000099,
+          "min": 20.51394700000128,
+          "max": 82.71285799999896,
+          "mean": 27.297177000000072
+        },
+        "update_gas": {
+          "n": 240,
+          "median": 51296,
+          "q1": 51296,
+          "q3": 51296,
+          "min": 51272,
+          "max": 51296,
+          "mean": 51294.35
+        },
+        "agg_gas": {
+          "n": 60,
+          "median": 35160,
+          "q1": 35160,
+          "q3": 35160,
+          "min": 35136,
+          "max": 69360,
+          "mean": 35726.6
+        },
+        "total_gas": 14454240,
+        "hash_ms_per_file": {
+          "n": 60,
+          "median": 0.013085599999976693,
+          "q1": 0.011886199999935343,
+          "q3": 0.014430999999967753,
+          "min": 0.009836400000131107,
+          "max": 0.025309600000036882,
+          "mean": 0.013707546666640457
+        },
+        "concurrent_updates_per_round_ms": {
+          "n": 60,
+          "median": 58.37521000000015,
+          "q1": 53.41786200000024,
+          "q3": 67.02382200000102,
+          "min": 46.736368999998376,
+          "max": 105.71848399999908,
+          "mean": 61.09346245
+        }
+      }
+    },
+    "mlp": {
+      "n_params": 11329,
+      "bytes_per_update": 90632,
+      "hash_crosscheck": "300/300",
+      "train_ms_per_round_median": 14.169447999961449,
+      "sequential": {
+        "total_s": 6.652851291000001,
+        "n_tx": 300,
+        "throughput_tx_per_s": 45.09344743746805,
+        "round_latency_ms": {
+          "n": 60,
+          "median": 107.76553400000194,
+          "q1": 102.9644559999997,
+          "q3": 114.32724899999812,
+          "min": 94.81324999999924,
+          "max": 147.02425399999993,
+          "mean": 110.41838969999996
+        },
+        "agg_latency_ms": {
+          "n": 60,
+          "median": 24.546902000001865,
+          "q1": 22.00827500000014,
+          "q3": 26.472349000003305,
+          "min": 18.90627499999755,
+          "max": 33.53280699999959,
+          "mean": 24.639234216666623
+        },
+        "update_gas": {
+          "n": 240,
+          "median": 51296,
+          "q1": 51296,
+          "q3": 51296,
+          "min": 51272,
+          "max": 51296,
+          "mean": 51294.15
+        },
+        "agg_gas": {
+          "n": 60,
+          "median": 35160,
+          "q1": 35148,
+          "q3": 35160,
+          "min": 35136,
+          "max": 69348,
+          "mean": 35725.8
+        },
+        "total_gas": 14454144,
+        "hash_ms_per_file": {
+          "n": 60,
+          "median": 0.08827840000012657,
+          "q1": 0.08225000000020373,
+          "q3": 0.09294900000022607,
+          "min": 0.06915859999971871,
+          "max": 0.1316846000001533,
+          "mean": 0.08884955000003777
+        },
+        "update_latency_ms": {
+          "n": 240,
+          "median": 20.750035999999454,
+          "q1": 19.02608600000167,
+          "q3": 22.9134120000017,
+          "min": 16.312595000003057,
+          "max": 49.94410399999833,
+          "mean": 21.44233630416667
+        }
+      },
+      "audit_honest": {
+        "flags": 0,
+        "audit_ms": 70.02472499999931,
+        "events": 300,
+        "last_round": 60
+      },
+      "deploy_gas": 428055,
+      "register_gas": 45149,
+      "concurrent": {
+        "total_s": 5.093113092000003,
+        "n_tx": 300,
+        "throughput_tx_per_s": 58.9030705937444,
+        "round_latency_ms": {
+          "n": 60,
+          "median": 80.99687400000039,
+          "q1": 75.487932,
+          "q3": 89.80772100000104,
+          "min": 65.26870199999757,
+          "max": 125.83460399999967,
+          "mean": 84.42032471666637
+        },
+        "agg_latency_ms": {
+          "n": 60,
+          "median": 24.233358999998018,
+          "q1": 21.9744230000033,
+          "q3": 27.176143000000593,
+          "min": 17.63785299999654,
+          "max": 34.87730499999816,
+          "mean": 24.82582253333318
+        },
+        "update_gas": {
+          "n": 240,
+          "median": 51296,
+          "q1": 51296,
+          "q3": 51296,
+          "min": 51272,
+          "max": 51296,
+          "mean": 51294.15
+        },
+        "agg_gas": {
+          "n": 60,
+          "median": 35160,
+          "q1": 35148,
+          "q3": 35160,
+          "min": 35136,
+          "max": 69348,
+          "mean": 35725.8
+        },
+        "total_gas": 14454144,
+        "hash_ms_per_file": {
+          "n": 60,
+          "median": 0.08813960000043153,
+          "q1": 0.08248620000013034,
+          "q3": 0.09248460000017075,
+          "min": 0.07174180000001798,
+          "max": 0.16086080000022776,
+          "mean": 0.08906033333335169
+        },
+        "concurrent_updates_per_round_ms": {
+          "n": 60,
+          "median": 56.53686799999923,
+          "q1": 51.91973000000144,
+          "q3": 65.71874100000059,
+          "min": 42.88712999999916,
+          "max": 92.022656000001,
+          "mean": 59.58816606666666
+        }
+      }
+    }
+  },
+  "tamper": {
+    "n_trials_each": 200,
+    "update_bitflip": {
+      "detected": 200,
+      "localised_exactly": 200,
+      "control_without_blockchain_detected": 0
+    },
+    "update_tiny_1e-9_nudge": {
+      "detected": 200,
+      "localised_exactly": 200,
+      "control_without_blockchain_detected": 0
+    },
+    "global_bitflip": {
+      "detected": 200,
+      "localised_exactly": 200,
+      "control_without_blockchain_detected": 0
+    },
+    "honest_audit_false_alarms": 0,
+    "coordinator_substitution": {
+      "n_trials": 100,
+      "by_attack": {
+        "sign_flip": {
+          "trials": 34,
+          "detected": 34
+        },
+        "scale_x10": {
+          "trials": 33,
+          "detected": 33
+        },
+        "gaussian_noise": {
+          "trials": 33,
+          "detected": 33
+        }
+      },
+      "detected_total": 100
+    },
+    "access_control": {
+      "n_trials_each": 100,
+      "unregistered_site_rejected": 100,
+      "positive_control_site_log_status": 1,
+      "duplicate_update_rejected": 100,
+      "wrong_round_update_rejected": 100,
+      "non_coordinator_aggregate_rejected": 100,
+      "wrong_round_aggregate_rejected": 100,
+      "state_unchanged": true,
+      "positive_control_aggregate_status": 1
+    },
+    "access_control_note": "rerun with revert reasons read via static call; first attempt matched error text that gas estimation does not return"
+  },
+  "scalability": [
+    {
+      "sites": 4,
+      "rounds": 20,
+      "n_tx": 100,
+      "total_s": 1.8163296519999859,
+      "tx_per_s": 55.05608516047107,
+      "round_ms_median": 90.81675599998562,
+      "gas_per_round_median": 240344
+    },
+    {
+      "sites": 8,
+      "rounds": 20,
+      "n_tx": 180,
+      "total_s": 3.274442614,
+      "tx_per_s": 54.971187838321974,
+      "round_ms_median": 168.1226729999762,
+      "gas_per_round_median": 445516
+    },
+    {
+      "sites": 16,
+      "rounds": 20,
+      "n_tx": 340,
+      "total_s": 5.193071018999995,
+      "tx_per_s": 65.47185639403641,
+      "round_ms_median": 260.0465189999959,
+      "gas_per_round_median": 855884
+    },
+    {
+      "sites": 32,
+      "rounds": 20,
+      "n_tx": 660,
+      "total_s": 9.937011900999991,
+      "tx_per_s": 66.41835660210714,
+      "round_ms_median": 484.5575539999991,
+      "gas_per_round_median": 1676596
+    },
+    {
+      "sites": 64,
+      "rounds": 20,
+      "n_tx": 1300,
+      "total_s": 19.113565088,
+      "tx_per_s": 68.01452235701304,
+      "round_ms_median": 940.7579050000058,
+      "gas_per_round_median": 3318020
+    }
+  ],
+  "hash_vs_size": [
+    {
+      "params": 353,
+      "megabytes": 0.002824,
+      "sha256_ms_median": 0.0034509999968577176
+    },
+    {
+      "params": 11329,
+      "megabytes": 0.090632,
+      "sha256_ms_median": 0.05873699998483062
+    },
+    {
+      "params": 100000,
+      "megabytes": 0.8,
+      "sha256_ms_median": 0.5152060000109486
+    },
+    {
+      "params": 1000000,
+      "megabytes": 8,
+      "sha256_ms_median": 5.215243999991799
+    },
+    {
+      "params": 10000000,
+      "megabytes": 80,
+      "sha256_ms_median": 69.42812600001344
+    }
+  ]
+}

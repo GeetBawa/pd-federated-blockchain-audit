@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+
+title: "Code and results for: federated learning with a blockchain audit log for Parkinson's disease detection from wearable sensors"
+version: "1.0.0"
+date-released: "2026-11-28"
+license: MIT
+
+repository-code: "https://github.com/YOUR-USERNAME/pd-federated-blockchain-audit"
+keywords:
+  - federated learning
+  - blockchain
+  - Parkinson's disease
+  - wearable sensors

@@ -1,0 +1,6 @@
+model,method,auc_all,auc_no_flat,ci_lo,ci_hi
+lr,central,0.863,0.855,0.78,0.924
+lr,fed,0.865,0.858,0.783,0.926
+mlp,central,0.879,0.872,0.801,0.934
+mlp,fed,0.886,0.88,0.815,0.938
+fi,threshold,0.781,0.773,0.707,0.848

@@ -1,0 +1,23 @@
+This version of µWS is not compatible with your Node.js build:
+
+Error: Cannot find module '../binaries/uws_linux_x64_127.node'
+Require stack:
+- <workdir>/chain/node_modules/ganache/node_modules/@trufflesuite/uws-js-unofficial/src/uws.js
+- <workdir>/chain/node_modules/ganache/dist/node/core.js
+- <workdir>/chain/bench.js
+Falling back to a NodeJS implementation; performance may be degraded.
+
+
+[perf] lr done
+[perf] mlp done
+[tamper] update_bitflip: detected 200/200, localised 200/200, control 0/200
+[tamper] update_tiny_1e-9_nudge: detected 200/200, localised 200/200, control 0/200
+[tamper] global_bitflip: detected 200/200, localised 200/200, control 0/200
+[tamper] coordinator substitution detected 100 / 100
+[access control] {"n_trials_each":100,"unregistered_site_rejected":0,"duplicate_update_rejected":0,"wrong_round_rejected":0,"non_coordinator_aggregate_rejected":0}
+[scale] 4 sites: 91 ms/round, 55 tx/s
+[scale] 8 sites: 168 ms/round, 55 tx/s
+[scale] 16 sites: 260 ms/round, 65 tx/s
+[scale] 32 sites: 485 ms/round, 66 tx/s
+[scale] 64 sites: 941 ms/round, 68 tx/s
+written <workdir>/work/results_chain.json

@@ -1,0 +1,17 @@
+task,model,scheme,contrast,mean_diff,ci_lo,ci_hi
+pd_vs_hc,lr,iid,fed - central,-0.001,-0.002,0.0
+pd_vs_hc,lr,iid,fed - local,0.048,0.041,0.055
+pd_vs_hc,lr,noniid,fed - central,-0.004,-0.007,-0.0
+pd_vs_hc,lr,noniid,fed - local,0.073,0.063,0.084
+pd_vs_hc,mlp,iid,fed - central,0.001,-0.001,0.002
+pd_vs_hc,mlp,iid,fed - local,0.058,0.049,0.068
+pd_vs_hc,mlp,noniid,fed - central,-0.003,-0.006,0.0
+pd_vs_hc,mlp,noniid,fed - local,0.087,0.074,0.1
+pd_vs_rest,lr,iid,fed - central,-0.001,-0.004,0.001
+pd_vs_rest,lr,iid,fed - local,0.07,0.06,0.08
+pd_vs_rest,lr,noniid,fed - central,-0.0,-0.003,0.002
+pd_vs_rest,lr,noniid,fed - local,0.107,0.092,0.122
+pd_vs_rest,mlp,iid,fed - central,-0.001,-0.004,0.002
+pd_vs_rest,mlp,iid,fed - local,0.074,0.063,0.085
+pd_vs_rest,mlp,noniid,fed - central,-0.002,-0.006,0.001
+pd_vs_rest,mlp,noniid,fed - local,0.114,0.1,0.127

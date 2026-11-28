@@ -1,0 +1,67 @@
+windows=8877 freeze=860 (9.7%) features=24 patients=10  [4s]
+patient         S01  S02   S03   S04   S05  S06  S07  S08  S09   S10
+windows         947  705  1001  1033  1039  990  803  381  865  1113
+freeze_windows   46   93   145     0   239   66   35  103  133     0
+  held-out S01 done (7s)
+  held-out S02 done (11s)
+  held-out S03 done (14s)
+  held-out S04 done (18s)
+  held-out S05 done (22s)
+  held-out S06 done (25s)
+  held-out S07 done (29s)
+  held-out S08 done (33s)
+  held-out S09 done (37s)
+  held-out S10 done (41s)
+
+=== POOLED over all held-out patients (cluster-bootstrap 95% CI over patients) ===
+model    method   auc  ci_lo  ci_hi  sens  spec  bacc
+   lr   central 0.863  0.787  0.929 0.800 0.776 0.788
+   lr       fed 0.865  0.790  0.930 0.795 0.781 0.788
+  mlp   central 0.879  0.807  0.938 0.784 0.809 0.797
+  mlp       fed 0.886  0.819  0.942 0.779 0.827 0.803
+   fi threshold 0.781  0.714  0.857 0.710 0.706 0.708
+
+=== Per-patient AUC (patients with freeze windows) ===
+model          fi      lr            mlp       
+method  threshold central    fed central    fed
+patient                                        
+S01         0.826   0.963  0.963   0.973  0.975
+S02         0.818   0.953  0.953   0.957  0.958
+S03         0.862   0.928  0.928   0.931  0.933
+S05         0.673   0.831  0.831   0.858  0.858
+S06         0.763   0.745  0.743   0.827  0.836
+S07         0.911   0.945  0.944   0.952  0.952
+S08         0.713   0.821  0.825   0.783  0.813
+S09         0.817   0.901  0.900   0.942  0.945
+
+=== Per-patient specificity (all patients) ===
+model          fi      lr            mlp       
+method  threshold central    fed central    fed
+patient                                        
+S01         0.513   0.168  0.179   0.238  0.297
+S02         0.755   0.843  0.858   0.918  0.935
+S03         0.501   0.778  0.784   0.780  0.785
+S04         0.729   0.886  0.890   0.915  0.927
+S05         0.741   0.815  0.819   0.854  0.858
+S06         0.843   0.847  0.859   0.898  0.929
+S07         0.861   0.841  0.845   0.852  0.871
+S08         0.540   0.658  0.637   0.709  0.694
+S09         0.706   0.855  0.858   0.884  0.898
+S10         0.771   0.972  0.973   0.978  0.987
+lr: mean per-patient AUC fed 0.886 vs central 0.886; max |diff| 0.0042
+mlp: mean per-patient AUC fed 0.909 vs central 0.903; max |diff| 0.0296
+freeze-index baseline mean per-patient AUC 0.798
+
+flat-sensor windows: 410 (4.6%), freeze among them: 0
+S03    164
+S06     45
+S07      2
+S10    199
+
+=== Sensitivity: pooled AUC with vs without flat-sensor windows ===
+model    method  auc_all  auc_no_flat  ci_lo  ci_hi
+   lr   central    0.863        0.855  0.780  0.924
+   lr       fed    0.865        0.858  0.783  0.926
+  mlp   central    0.879        0.872  0.801  0.934
+  mlp       fed    0.886        0.880  0.815  0.938
+   fi threshold    0.781        0.773  0.707  0.848

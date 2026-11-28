@@ -1,0 +1,6 @@
+# Versions below are the ones recorded in results/*/run_info.json.
+# pandas and scipy versions were not recorded: run `pip freeze` on your machine and pin them.
+numpy==2.5.3
+scikit-learn==1.9.1
+pandas>=2.2
+scipy>=1.13
